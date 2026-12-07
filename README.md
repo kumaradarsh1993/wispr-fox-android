@@ -6,13 +6,12 @@ Built for **Indian English + Hindi code-switching**, long ramble-y recordings, a
 
 Website: https://kumaradarsh1993.github.io/wispr-fox-android/
 
-**Download:** the **[Releases page](https://github.com/kumaradarsh1993/wispr-fox-android/releases)** always has the latest APK + notes. Current stable: **v2.1.0** (accounts + cross-device sync, UI redesign + dark theme, ownership-scoped delete + Purge).
+**Download:** the **[Releases page](https://github.com/kumaradarsh1993/wispr-fox-android/releases)** always has the latest APK + notes. Current stable: **[v2.3.0](https://github.com/kumaradarsh1993/wispr-fox-android/releases/download/v2.3.0/wispr-fox-android-v2.3.0.apk)** (Conversations get their own tab; long recordings show real progress and upload much smaller).
 
-Latest preview: **v2.2.0-nightly.2** adds direct Android sharing/upload,
-diarized meetings and Meeting Notes, focused reading, compact four-tab
-navigation, independent AI defaults, additional Foxy avatars, and a home-screen
-widget. nightly.2 also tightens update identity, provider-key preflight, and
-queued-audio clearing. It remains a nightly pending S23 Ultra device QA.
+Latest preview: **v2.4.0-nightly.1** rebuilds the app around turning Voice
+Recorder files into transcripts. Dictating into other apps becomes a switch
+that is off by default, and the floating fox never draws over banking and
+payment apps.
 
 ---
 
@@ -70,4 +69,4 @@ CI builds on every tag push (`v*`) and attaches an installable APK to the GitHub
 
 ## Current version
 
-**Stable: v2.1.0** — optional accounts + cross-device transcript sync (your audio stays on the phone), a full UI redesign on a real design system with a dark theme, and ownership-scoped delete + a Purge reset shared with the desktop and web apps. Builds on v1.4.0's audio-file import, multi-provider STT, OpenAI cleanup, and the Fable reliability batch. See the Releases page for notes.
+**Stable: v2.3.0** — Conversations in their own tab, real progress while long recordings are prepared and uploaded, and imported audio compressed before upload. Builds on v2.1.0's optional accounts + cross-device transcript sync (your audio stays on the phone), the UI redesign with a dark theme, and ownership-scoped delete + Purge shared with the desktop and web apps. See the Releases page for notes.

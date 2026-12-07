@@ -16,8 +16,8 @@ window.PRODUCT_SITE = {
   downloads: [
     {
       label: "Download APK",
-      note: "Codex preview v1.2.0-codex.2",
-      href: "https://github.com/kumaradarsh1993/wispr-fox-android/releases/download/v1.2.0-codex.2/wispr-fox-android-v1.2.0-codex.2.apk"
+      note: "Stable v2.3.0",
+      href: "https://github.com/kumaradarsh1993/wispr-fox-android/releases/download/v2.3.0/wispr-fox-android-v2.3.0.apk"
     },
     {
       label: "All releases",
@@ -59,11 +59,11 @@ window.PRODUCT_SITE = {
     }
   ],
   downloadTitle: "APK first, source always visible",
-  downloadIntro: "Start with the Codex preview APK for the newest provider and paste-safety work, or use the release history for the last Claude stable.",
+  downloadIntro: "wispr-fox Android v2.3.0 is the current stable APK: Conversations in their own tab, real progress for long recordings, and much smaller uploads. Preview builds are on the releases page.",
   panels: [
     {
-      title: "Codex preview APK",
-      body: "The newest Android build with multi-provider speech-to-text and safer paste handling."
+      title: "Stable APK",
+      body: "v2.3.0: multi-provider speech-to-text, optional account sync with the desktop and web apps, and Conversations in their own tab."
     },
     {
       title: "Permissions",
